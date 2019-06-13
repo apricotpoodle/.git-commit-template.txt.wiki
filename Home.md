@@ -7,5 +7,5 @@ Save the above file to your local machine and use
 
 For example, if you saved it to your home folder, try:
 
-git config --global commit.template ~/.git-commit-template.txt
+``git config --global commit.template ~/.git-commit-template.txt
 
